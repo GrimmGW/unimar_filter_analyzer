@@ -9,7 +9,7 @@ export default function ResultDisplay({ photoDataUrl, result, onNewAnalysis, onS
   return (
     <div className="results-page__panel" style={style}>
       <div className="columns is-vcentered is-multiline results-columns">
-        <div className="column is-12-tablet is-5-desktop">
+        <div className="column is-12-tablet is-5-desktop results-photo-column">
           <div className="results-photo-frame">
             <img
               src={photoDataUrl}
@@ -22,6 +22,9 @@ export default function ResultDisplay({ photoDataUrl, result, onNewAnalysis, onS
         <div className="column is-12-tablet is-7-desktop results-content">
           <span className="results-content__badge">Tu resultado</span>
           <h1 className="results-content__title">{result.title}</h1>
+          {result.subtitle && (
+            <p className="results-content__subtitle">{result.subtitle}</p>
+          )}
           <p className="results-content__description">{result.description}</p>
 
           <div className="results-content__swatches" aria-hidden="true">

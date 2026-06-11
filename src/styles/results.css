@@ -9,21 +9,28 @@
   box-shadow: var(--shadow-soft);
 }
 
+.results-photo-column {
+  display: flex;
+  justify-content: center;
+}
+
 .results-photo-frame {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
   border-radius: var(--radius-lg);
   overflow: hidden;
   aspect-ratio: 4 / 5;
   max-height: 420px;
   background: var(--result-secondary, rgba(255, 255, 255, 0.5));
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .results-photo-frame__image {
   width: 100%;
   height: 100%;
+  display: block;
   object-fit: cover;
+  object-position: center center;
 }
 
 .results-content__badge {
@@ -41,6 +48,15 @@
 .results-content__title {
   font-size: clamp(1.75rem, 4vw, 2.75rem);
   color: var(--result-primary, var(--color-text));
+  margin-bottom: 0.5rem;
+}
+
+.results-content__subtitle {
+  display: inline-block;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--result-secondary, rgba(26, 26, 26, 0.65));
   margin-bottom: 1rem;
 }
 

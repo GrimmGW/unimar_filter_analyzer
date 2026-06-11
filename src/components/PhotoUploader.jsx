@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { useIsMobile } from '../hooks/useIsMobile'
+import CameraModal from './CameraModal'
 import {
   ALLOWED_EXTENSIONS,
   getAcceptAttribute,
@@ -11,10 +12,10 @@ const FORMATS_LABEL = ALLOWED_EXTENSIONS.join(', ')
 export default function PhotoUploader({ onPhotoReady }) {
   const isMobile = useIsMobile()
   const fileInputRef = useRef(null)
-  const cameraInputRef = useRef(null)
   const [preview, setPreview] = useState(null)
   const [error, setError] = useState('')
   const [isProcessing, setIsProcessing] = useState(false)
+  const [showCamera, setShowCamera] = useState(false)
 
   const handleFile = async (file) => {
     if (!file) return
@@ -46,13 +47,16 @@ export default function PhotoUploader({ onPhotoReady }) {
   }
 
   const openFilePicker = () => fileInputRef.current?.click()
-  const openCamera = () => cameraInputRef.current?.click()
 
   const handleChangePhoto = () => {
     setPreview(null)
     setError('')
     onPhotoReady(null)
     openFilePicker()
+  }
+
+  const handleCameraCapture = (file) => {
+    handleFile(file)
   }
 
   const acceptValue = getAcceptAttribute()
@@ -108,7 +112,7 @@ export default function PhotoUploader({ onPhotoReady }) {
                 <button
                   type="button"
                   className="button is-rounded btn-primary"
-                  onClick={openCamera}
+                  onClick={() => setShowCamera(true)}
                   disabled={isProcessing}
                 >
                   Tomar foto
@@ -132,14 +136,13 @@ export default function PhotoUploader({ onPhotoReady }) {
         hidden
         onChange={handleInputChange}
       />
-      <input
-        ref={cameraInputRef}
-        type="file"
-        accept={acceptValue}
-        capture="user"
-        hidden
-        onChange={handleInputChange}
-      />
+
+      {showCamera && (
+        <CameraModal
+          onCapture={handleCameraCapture}
+          onClose={() => setShowCamera(false)}
+        />
+      )}
     </div>
   )
 }

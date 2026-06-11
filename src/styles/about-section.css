@@ -1,0 +1,300 @@
+.about-section {
+  --about-bg: #1a3d32;
+  --about-text: rgba(255, 255, 255, 0.92);
+  --about-text-muted: rgba(255, 255, 255, 0.72);
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: var(--about-bg);
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  padding: clamp(3.5rem, 9vw, 6rem) clamp(1.5rem, 5vw, 3.5rem)
+    clamp(7.5rem, 18vw, 10.5rem);
+}
+
+.about-section::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(3.5rem, 9vw, 5rem);
+  transform: translateY(100%);
+  background: var(--about-bg);
+  pointer-events: none;
+}
+
+.about-section__inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-section__pill {
+  display: inline-block;
+  padding: 0.5rem 1.15rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  border-radius: var(--radius-pill);
+  font-size: clamp(0.75rem, 2vw, 0.88rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--about-text);
+  margin-bottom: 1.75rem;
+}
+
+.about-section__title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  color: #fff;
+  margin-bottom: 1.5rem;
+  max-width: none;
+  line-height: 1.12;
+}
+
+.about-section__title-accent {
+  color: var(--color-yellow);
+  text-decoration: underline;
+  text-decoration-color: var(--color-orange);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.15em;
+}
+
+.about-section__title-highlight {
+  color: var(--color-yellow);
+}
+
+.about-section__description {
+  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+  line-height: 1.8;
+  color: var(--about-text-muted);
+  max-width: none;
+  margin: 0;
+  padding-right: clamp(0rem, 3vw, 2rem);
+}
+
+.about-section__carousel-col {
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (min-width: 769px) {
+  .about-section__carousel-col {
+    justify-content: flex-end;
+    padding-left: 1.5rem;
+  }
+}
+
+/* Vertical carousel */
+.about-carousel {
+  display: flex;
+  align-items: stretch;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+.about-carousel__indicator {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+  padding-block: 1rem;
+}
+
+.about-carousel__indicator-bar {
+  display: block;
+  width: 5px;
+  height: clamp(3rem, 8vw, 4.5rem);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.25);
+  transition: background 0.35s ease, opacity 0.35s ease;
+}
+
+.about-carousel__indicator-bar--active {
+  background: var(--color-green);
+  opacity: 1;
+}
+
+.about-carousel__viewport {
+  flex: 1;
+  min-width: 0;
+  height: clamp(380px, 52vw, 520px);
+  overflow: hidden;
+  border-radius: 1.5rem;
+}
+
+.about-carousel__track {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateY(calc(var(--slide-index, 0) * -100%));
+}
+
+.about-carousel__slide {
+  flex: 0 0 100%;
+  height: 100%;
+  display: flex;
+  align-items: stretch;
+  padding: 0;
+}
+
+.about-carousel__card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background: var(--result-bg, #fff);
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.about-carousel__card-image-wrap {
+  flex: 1 1 auto;
+  min-height: 55%;
+  overflow: hidden;
+  background: var(--result-secondary, rgba(255, 255, 255, 0.5));
+}
+
+.about-carousel__card-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-carousel__card-body {
+  flex-shrink: 0;
+  padding: 1.35rem 1.5rem 1.5rem;
+}
+
+.about-carousel__card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.about-carousel__card-text {
+  min-width: 0;
+}
+
+.about-carousel__card-badge {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: var(--result-accent, var(--color-orange));
+  font-size: clamp(0.65rem, 1.6vw, 0.72rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: rgba(26, 26, 26, 0.85);
+  margin-bottom: 0.65rem;
+}
+
+.about-carousel__card-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.2rem, 2.8vw, 1.55rem);
+  line-height: 1.25;
+  color: var(--result-primary, var(--color-text));
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.about-carousel__card-arrow {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.65rem;
+  background: var(--color-yellow);
+  color: var(--color-text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .about-section__content-col {
+    text-align: center;
+  }
+
+  .about-section__pill {
+    margin-inline: auto;
+    display: inline-block;
+  }
+
+  .about-section__title {
+    text-align: center;
+  }
+
+  .about-section__description {
+    padding-right: 0;
+    margin-bottom: 2.5rem;
+    text-align: center;
+  }
+
+  .about-carousel {
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .about-carousel__viewport {
+    order: 1;
+    width: 100%;
+    height: clamp(360px, 95vw, 440px);
+  }
+
+  .about-carousel__track {
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    transform: translateX(calc(var(--slide-index, 0) * -100%));
+  }
+
+  .about-carousel__slide {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+  }
+
+  .about-carousel__indicator {
+    order: 2;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 0.65rem;
+    padding-block: 0;
+    margin-top: 1.25rem;
+  }
+
+  .about-carousel__indicator-bar {
+    width: clamp(2.5rem, 14vw, 3.5rem);
+    height: 5px;
+  }
+}
+
+@media screen and (min-width: 1216px) {
+  .about-carousel__viewport {
+    min-height: 480px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-carousel__track {
+    transition: none;
+  }
+}

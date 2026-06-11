@@ -1,10 +1,17 @@
 .navbar {
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 50;
-  background: transparent;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(249, 247, 242, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(26, 26, 26, 0.06);
   width: 100%;
-  padding: 1rem clamp(1.25rem, 4vw, 3.5rem) 0;
+  max-width: 100%;
+  overflow-x: clip;
+  padding: 0.85rem clamp(1.25rem, 4vw, 3.5rem);
 }
 
 .navbar__inner {
@@ -161,7 +168,7 @@
 
 @media screen and (max-width: 900px) {
   .navbar {
-    padding: 0.85rem 1rem 0;
+    padding: 0.75rem 1rem;
   }
 
   .navbar__inner {

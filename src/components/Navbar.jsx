@@ -1,18 +1,60 @@
 import { useState } from 'react'
-import { NavLink } from 'react-router-dom'
+import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import unimarLogo from '../assets/UnimarB_logo.png'
 import '../styles/navbar.css'
 
 const NAV_ITEMS = [
-  { label: 'Analizar', to: '/', isRoute: true },
-  { label: 'Sobre la página', to: '#sobre', isRoute: false },
-  { label: 'Contacto', to: '#contacto', isRoute: false },
+  { label: 'Analizar', scrollTop: true },
+  { label: 'Sobre la página', hash: '#sobre-la-pagina' },
+  { label: 'Contacto', hash: '#contacto' },
 ]
+
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' })
+}
+
+function scrollToHash(hash) {
+  const target = document.querySelector(hash)
+  if (!target) return false
+  target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  return true
+}
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const location = useLocation()
+  const navigate = useNavigate()
 
   const closeMenu = () => setMenuOpen(false)
+
+  const handleAnchorClick = (event, hash) => {
+    event.preventDefault()
+    closeMenu()
+
+    if (location.pathname === '/') {
+      scrollToHash(hash)
+      window.history.replaceState(null, '', hash)
+      return
+    }
+
+    navigate(`/${hash}`)
+  }
+
+  const handleAnalizarClick = (event) => {
+    event.preventDefault()
+    closeMenu()
+
+    if (location.pathname !== '/') {
+      navigate('/', { state: { scrollToTop: true } })
+      return
+    }
+
+    if (location.hash) {
+      window.history.replaceState(null, '', '/')
+    }
+
+    scrollToTop()
+  }
 
   return (
     <header className="navbar">
@@ -32,22 +74,21 @@ export default function Navbar() {
           <ul className="navbar__list">
             {NAV_ITEMS.map((item) => (
               <li key={item.label}>
-                {item.isRoute ? (
-                  <NavLink
-                    to={item.to}
-                    className={({ isActive }) =>
-                      `navbar__pill ${isActive ? 'navbar__pill--active' : ''}`
-                    }
-                    onClick={closeMenu}
-                    end
+                {item.scrollTop ? (
+                  <a
+                    href="/"
+                    className={`navbar__pill${
+                      location.pathname === '/' ? ' navbar__pill--active' : ''
+                    }`}
+                    onClick={handleAnalizarClick}
                   >
                     {item.label}
-                  </NavLink>
+                  </a>
                 ) : (
                   <a
-                    href={item.to}
+                    href={item.hash}
                     className="navbar__pill"
-                    onClick={closeMenu}
+                    onClick={(event) => handleAnchorClick(event, item.hash)}
                   >
                     {item.label}
                   </a>

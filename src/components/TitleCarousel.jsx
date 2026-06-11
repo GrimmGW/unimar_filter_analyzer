@@ -13,7 +13,10 @@ export default function TitleCarousel({ results }) {
               key={`${result.id}-${index}`}
               className={`title-carousel__pill title-carousel__pill--${COLOR_CLASSES[index % COLOR_CLASSES.length]}`}
             >
-              {result.title}
+              <span className="title-carousel__pill-title">{result.title}</span>
+              {result.subtitle && (
+                <span className="title-carousel__pill-subtitle">{result.subtitle}</span>
+              )}
             </span>
           ))}
         </div>

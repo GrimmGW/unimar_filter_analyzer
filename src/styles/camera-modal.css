@@ -1,0 +1,54 @@
+.camera-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.camera-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 26, 26, 0.65);
+}
+
+.camera-modal__panel {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 22rem);
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+.camera-modal__video {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: calc(var(--radius-lg) - 0.5rem);
+  background: #111;
+  display: block;
+}
+
+.camera-modal__error {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  text-align: center;
+  color: #c0392b;
+  background: rgba(192, 57, 43, 0.08);
+  border-radius: 0.75rem;
+  line-height: 1.5;
+}
+
+.camera-modal__actions {
+  display: flex;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.camera-modal__actions .button {
+  flex: 1;
+}

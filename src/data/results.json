@@ -1,42 +1,34 @@
 {
   "results": [
     {
-      "id": "flutter-mobile-dev",
-      "title": "Ingeniero de sistemas y desarrollador de aplicaciones móviles en Flutter",
-      "description": "Diseñas y construyes apps multiplataforma con interfaces fluidas, conectando lógica, diseño y experiencia de usuario.",
-      "colors": {
-        "primary": "rgb(88, 101, 242)",
-        "secondary": "rgb(54, 209, 220)",
-        "accent": "rgb(255, 107, 53)",
-        "background": "rgb(245, 247, 255)"
-      }
-    },
-    {
-      "id": "medico-general",
-      "title": "Médico general especializado en atención primaria",
-      "description": "Diagnosticas, acompañas y cuidas la salud de las personas, combinando ciencia, empatía y vocación de servicio.",
+      "id": "turismo-cinco-estrellas",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El elevador del turismo cinco estrellas",
+      "description": "El próximo estratega de calidad que implementará normas ISO en las posadas locales para elevar el turismo de Margarita al estándar 5 estrellas.",
       "colors": {
         "primary": "rgb(46, 125, 50)",
         "secondary": "rgb(129, 199, 132)",
-        "accent": "rgb(255, 214, 0)",
+        "accent": "rgb(255, 107, 53)",
         "background": "rgb(232, 245, 233)"
       }
     },
     {
-      "id": "disenador-ux",
-      "title": "Diseñador UX/UI y creativo digital",
-      "description": "Transformas ideas en experiencias visuales intuitivas, investigando usuarios y prototipando soluciones memorables.",
+      "id": "protector-tortugas",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El protector de tortugas conectado",
+      "description": "El futuro desarrollador que integrará un sistema de alerta temprana para proteger los nidos de tortugas en nuestras costas.",
       "colors": {
-        "primary": "rgb(123, 94, 167)",
-        "secondary": "rgb(255, 107, 157)",
+        "primary": "rgb(100, 149, 237)",
+        "secondary": "rgb(173, 216, 230)",
         "accent": "rgb(255, 210, 63)",
-        "background": "rgb(248, 240, 255)"
+        "background": "rgb(240, 248, 255)"
       }
     },
     {
-      "id": "emprendedor-tech",
-      "title": "Emprendedor tecnológico y fundador de startups",
-      "description": "Identificas oportunidades, construyes equipos y lanzas productos innovadores que resuelven problemas reales.",
+      "id": "colas-ferry",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El eliminador de colas del ferry",
+      "description": "El futuro experto en mejora continua que encontrará una forma de hacer que las colas para el ferry sean cosa del pasado.",
       "colors": {
         "primary": "rgb(255, 107, 53)",
         "secondary": "rgb(255, 210, 63)",
@@ -45,14 +37,711 @@
       }
     },
     {
-      "id": "docente-universitario",
-      "title": "Docente universitario e investigador académico",
-      "description": "Compartes conocimiento, guías a nuevas generaciones y produces investigación que enriquece tu comunidad.",
+      "id": "hogar-inteligente",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El arquitecto del hogar inteligente",
+      "description": "El futuro ingeniero que implementará un sistema de domótica para que tu casa en la isla se enfríe sola antes de que llegues de la universidad.",
+      "colors": {
+        "primary": "rgb(63, 81, 181)",
+        "secondary": "rgb(121, 134, 203)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(232, 234, 246)"
+      }
+    },
+    {
+      "id": "red-emprendedores",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El tejedor de la red emprendedora",
+      "description": "El futuro ingeniero que creará una app para conectar a todos los emprendedores de la isla y convertirlos en la red comercial más eficiente del Caribe.",
+      "colors": {
+        "primary": "rgb(94, 92, 230)",
+        "secondary": "rgb(167, 139, 250)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(245, 243, 255)"
+      }
+    },
+    {
+      "id": "tutor-ia-ingenieria",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El tutor IA de ingeniería",
+      "description": "El próximo genio de la IA que creará un tutor virtual que sabe más que Wikipedia y te ayuda con todas las materias de ingeniería.",
+      "colors": {
+        "primary": "rgb(88, 101, 242)",
+        "secondary": "rgb(54, 209, 220)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(245, 247, 255)"
+      }
+    },
+    {
+      "id": "realidad-aumentada-historia",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El crononauta de realidad aumentada",
+      "description": "El futuro ingeniero de sistemas que creará un filtro de realidad aumentada para ver cómo se vería cualquier punto de la isla hace 100 años.",
       "colors": {
         "primary": "rgb(100, 149, 237)",
         "secondary": "rgb(173, 216, 230)",
-        "accent": "rgb(255, 107, 53)",
+        "accent": "rgb(255, 210, 63)",
         "background": "rgb(240, 248, 255)"
+      }
+    },
+    {
+      "id": "road-trip-margarita",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El planificador del road trip perfecto",
+      "description": "El futuro ingeniero de sistemas que creará la aplicación definitiva para planificar el \"road trip\" perfecto por toda la isla de Margarita.",
+      "colors": {
+        "primary": "rgb(63, 81, 181)",
+        "secondary": "rgb(121, 134, 203)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(232, 234, 246)"
+      }
+    },
+    {
+      "id": "cazador-ola-perfecta",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El cazador de la ola perfecta",
+      "description": "El futuro experto en Big Data que analizará los patrones de las mareas para ayudar a los surfistas a encontrar la ola perfecta.",
+      "colors": {
+        "primary": "rgb(94, 92, 230)",
+        "secondary": "rgb(167, 139, 250)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(245, 243, 255)"
+      }
+    },
+    {
+      "id": "guardian-maquinas-isla",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El guardián de las máquinas isleñas",
+      "description": "El futuro experto en mantenimiento industrial que creará un plan de gestión total para que ninguna máquina en la isla se quede sin funcionar.",
+      "colors": {
+        "primary": "rgb(198, 40, 40)",
+        "secondary": "rgb(239, 154, 154)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(255, 235, 238)"
+      }
+    },
+    {
+      "id": "cadena-frio",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El maestro de la cadena de frío",
+      "description": "El futuro experto en cadena de frío que diseñará un sistema de distribución eficiente para que los productos frescos no se dañen en el transporte.",
+      "colors": {
+        "primary": "rgb(198, 40, 40)",
+        "secondary": "rgb(239, 154, 154)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(255, 235, 238)"
+      }
+    },
+    {
+      "id": "residuos-a-energia",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El transformador de residuos en energía",
+      "description": "El futuro experto en procesos que diseñará un sistema para convertir los residuos orgánicos de los mercados en energía limpia para la comunidad.",
+      "colors": {
+        "primary": "rgb(255, 107, 53)",
+        "secondary": "rgb(255, 210, 63)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(255, 248, 240)"
+      }
+    },
+    {
+      "id": "alquimista-plastico-playa",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El alquimista del plástico playero",
+      "description": "El futuro ingeniero que montará una planta de reciclaje inteligente para transformar el plástico de las playas en muebles de diseño.",
+      "colors": {
+        "primary": "rgb(109, 76, 65)",
+        "secondary": "rgb(161, 136, 127)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(239, 235, 233)"
+      }
+    },
+    {
+      "id": "profeta-lluvia",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El profeta de la lluvia local",
+      "description": "El futuro desarrollador que creará una app para predecir exactamente cuándo va a caer el agua en tu sector.",
+      "colors": {
+        "primary": "rgb(94, 92, 230)",
+        "secondary": "rgb(167, 139, 250)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(245, 243, 255)"
+      }
+    },
+    {
+      "id": "impulsor-pymes",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El impulsor digital de las pymes",
+      "description": "El próximo programador que diseñará un software de gestión para que las pymes locales compitan al nivel de las grandes empresas internacionales.",
+      "colors": {
+        "primary": "rgb(33, 150, 243)",
+        "secondary": "rgb(144, 202, 249)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(227, 242, 253)"
+      }
+    },
+    {
+      "id": "juguetes-reciclados",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El fabricante de juguetes reciclados",
+      "description": "El futuro ingeniero que diseñará una fábrica de juguetes educativos hechos con materiales reciclados de la isla.",
+      "colors": {
+        "primary": "rgb(109, 76, 65)",
+        "secondary": "rgb(161, 136, 127)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(239, 235, 233)"
+      }
+    },
+    {
+      "id": "maestro-lean-gastronomia",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El maestro Lean de la gastronomía",
+      "description": "El futuro genio que implementará la metodología Lean en los restaurantes de la isla para que nunca esperes más de 10 minutos por tu comida.",
+      "colors": {
+        "primary": "rgb(109, 76, 65)",
+        "secondary": "rgb(161, 136, 127)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(239, 235, 233)"
+      }
+    },
+    {
+      "id": "guardian-patrimonio",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El guardián digital del patrimonio",
+      "description": "El próximo programador que diseñará un sistema de seguridad infalible para proteger todos los tesoros históricos de Nueva Esparta.",
+      "colors": {
+        "primary": "rgb(88, 101, 242)",
+        "secondary": "rgb(54, 209, 220)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(245, 247, 255)"
+      }
+    },
+    {
+      "id": "perla-cripto",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El padre de la perla cripto",
+      "description": "El futuro experto en blockchain que creará la primera criptomoneda respaldada por perlas margariteñas.",
+      "colors": {
+        "primary": "rgb(100, 149, 237)",
+        "secondary": "rgb(173, 216, 230)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(240, 248, 255)"
+      }
+    },
+    {
+      "id": "flutter-apps-moviles",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "Desarrollador de aplicaciones móviles en Flutter",
+      "description": "El próximo desarrollador que llevará la experiencia margariteña al bolsillo de todo el mundo con apps móviles en Flutter tan fluidas que parecen hechas en la isla.",
+      "colors": {
+        "primary": "rgb(88, 101, 242)",
+        "secondary": "rgb(54, 209, 220)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(245, 247, 255)"
+      }
+    },
+    {
+      "id": "campus-verde",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El optimizador del campus verde",
+      "description": "El próximo ingeniero que diseñará un algoritmo para optimizar el consumo eléctrico de la universidad y convertirla en el campus más verde.",
+      "colors": {
+        "primary": "rgb(33, 150, 243)",
+        "secondary": "rgb(144, 202, 249)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(227, 242, 253)"
+      }
+    },
+    {
+      "id": "cfo-comerciantes",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El CFO de los comerciantes locales",
+      "description": "El futuro estratega de costos que ayudará a los pequeños comerciantes de la isla a manejar sus finanzas como un CEO de Wall Street.",
+      "colors": {
+        "primary": "rgb(198, 40, 40)",
+        "secondary": "rgb(239, 154, 154)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(255, 235, 238)"
+      }
+    },
+    {
+      "id": "transicion-eolica",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El líder de la transición eólica",
+      "description": "El próximo ingeniero industrial que liderará la transición energética de Margarita, convirtiendo los vientos de la isla en la fuente principal de energía.",
+      "colors": {
+        "primary": "rgb(121, 85, 72)",
+        "secondary": "rgb(215, 204, 200)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(250, 245, 242)"
+      }
+    },
+    {
+      "id": "fabricante-3d-repuestos",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El fabricante 3D sin esperar el barco",
+      "description": "El próximo genio de la manufactura que creará una fábrica de piezas de repuesto para vehículos usando impresión 3D, ¡adiós a esperar el barco!",
+      "colors": {
+        "primary": "rgb(46, 125, 50)",
+        "secondary": "rgb(129, 199, 132)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(232, 245, 233)"
+      }
+    },
+    {
+      "id": "empaques-ecologicos",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El diseñador de empaques ecológicos",
+      "description": "El futuro visionario que rediseñará los empaques de los productos locales para que tengan un diseño ecológico y de clase mundial.",
+      "colors": {
+        "primary": "rgb(198, 40, 40)",
+        "secondary": "rgb(239, 154, 154)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(255, 235, 238)"
+      }
+    },
+    {
+      "id": "escudo-cibernetico",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El escudo cibernético de la isla",
+      "description": "El futuro gurú de la ciberseguridad que creará un firewall tan potente que ni los virus más pesados podrán con el internet margariteño.",
+      "colors": {
+        "primary": "rgb(100, 149, 237)",
+        "secondary": "rgb(173, 216, 230)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(240, 248, 255)"
+      }
+    },
+    {
+      "id": "citas-medicas-sin-cola",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El organizador de citas sin colas",
+      "description": "El próximo ingeniero que creará una aplicación para gestionar citas médicas en la isla sin tener que hacer colas desde la madrugada.",
+      "colors": {
+        "primary": "rgb(56, 142, 170)",
+        "secondary": "rgb(129, 212, 250)",
+        "accent": "rgb(255, 107, 157)",
+        "background": "rgb(232, 245, 252)"
+      }
+    },
+    {
+      "id": "moda-fibra-coco",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El diseñador de moda en fibra de coco",
+      "description": "El próximo estratega de producción que diseñará un sistema para fabricar ropa con fibra de coco, ¡la moda sustentable que viene de Margarita!",
+      "colors": {
+        "primary": "rgb(46, 125, 50)",
+        "secondary": "rgb(129, 199, 132)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(232, 245, 233)"
+      }
+    },
+    {
+      "id": "game-dev-chiringuito",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El game dev del chiringuito",
+      "description": "El futuro creador de videojuegos que pondrá a Margarita en el mapa del e-sports mundial con un simulador de gestión de chiringuitos de playa.",
+      "colors": {
+        "primary": "rgb(94, 92, 230)",
+        "secondary": "rgb(167, 139, 250)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(245, 243, 255)"
+      }
+    },
+    {
+      "id": "relojero-puertos",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El relojero de los puertos",
+      "description": "El próximo experto en logística que optimizará el tráfico de los puertos de Margarita para que los barcos lleguen como reloj suizo.",
+      "colors": {
+        "primary": "rgb(191, 87, 0)",
+        "secondary": "rgb(255, 183, 77)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(255, 243, 224)"
+      }
+    },
+    {
+      "id": "guia-turistica-emocional",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El guía turístico emocional",
+      "description": "El futuro desarrollador que creará una app de guía turística inteligente que te recomienda el lugar perfecto según tu estado de ánimo.",
+      "colors": {
+        "primary": "rgb(94, 92, 230)",
+        "secondary": "rgb(167, 139, 250)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(245, 243, 255)"
+      }
+    },
+    {
+      "id": "pesca-fresca-caracas",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El optimizador de la pesca fresca",
+      "description": "El próximo ingeniero industrial que optimizará los procesos de los pescadores artesanales para que su captura llegue fresca a Caracas en tiempo récord.",
+      "colors": {
+        "primary": "rgb(191, 87, 0)",
+        "secondary": "rgb(255, 183, 77)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(255, 243, 224)"
+      }
+    },
+    {
+      "id": "red-meme-unimar",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El creador de la red meme UNIMAR",
+      "description": "El próximo desarrollador que creará una red social exclusiva para estudiantes de la UNIMAR donde los memes sobre exámenes sean la moneda oficial.",
+      "colors": {
+        "primary": "rgb(88, 101, 242)",
+        "secondary": "rgb(54, 209, 220)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(245, 247, 255)"
+      }
+    },
+    {
+      "id": "biogas-turistico",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El generador de biogás turístico",
+      "description": "El próximo ingeniero que diseñará una planta de biogás para generar electricidad utilizando los desechos de los restaurantes de la zona turística.",
+      "colors": {
+        "primary": "rgb(121, 85, 72)",
+        "secondary": "rgb(215, 204, 200)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(250, 245, 242)"
+      }
+    },
+    {
+      "id": "interprete-isleno",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El intérprete del hablar isleño",
+      "description": "El futuro programador que creará un sistema de traducción en tiempo real para que los estudiantes de intercambio no sufran con nuestro hablar.",
+      "colors": {
+        "primary": "rgb(63, 81, 181)",
+        "secondary": "rgb(121, 134, 203)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(232, 234, 246)"
+      }
+    },
+    {
+      "id": "traductor-turistas",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El traductor universal de turistas",
+      "description": "El próximo ingeniero que diseñará una inteligencia artificial capaz de traducir el lenguaje de los turistas en Porlamar a cualquier idioma del mundo.",
+      "colors": {
+        "primary": "rgb(33, 150, 243)",
+        "secondary": "rgb(144, 202, 249)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(227, 242, 253)"
+      }
+    },
+    {
+      "id": "ergonomista-unimar",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El ergonomista del estudiante UNIMAR",
+      "description": "El futuro experto en ergonomía que diseñará sillas y espacios de trabajo para que los estudiantes de la UNIMAR rindan el doble sin cansarse.",
+      "colors": {
+        "primary": "rgb(255, 107, 53)",
+        "secondary": "rgb(255, 210, 63)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(255, 248, 240)"
+      }
+    },
+    {
+      "id": "acelerador-aeropuerto",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El acelerador del aeropuerto",
+      "description": "El próximo genio que reorganizará los flujos de trabajo en el aeropuerto para que los pasajeros salgan más rápido que volando.",
+      "colors": {
+        "primary": "rgb(46, 125, 50)",
+        "secondary": "rgb(129, 199, 132)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(232, 245, 233)"
+      }
+    },
+    {
+      "id": "dulce-lechosa-export",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El maestro exportador de dulce de lechosa",
+      "description": "El futuro ingeniero industrial que rediseñará el proceso de producción de los mejores dulces de lechosa de toda Venezuela para exportarlos al mundo.",
+      "colors": {
+        "primary": "rgb(255, 107, 53)",
+        "secondary": "rgb(255, 210, 63)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(255, 248, 240)"
+      }
+    },
+    {
+      "id": "aji-margariteno-vacio",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El conservador del ají margariteño",
+      "description": "El futuro ingeniero industrial que desarrollará un sistema de empaquetado al vacío para que el ají margariteño mantenga su sabor intacto en cualquier parte del mundo.",
+      "colors": {
+        "primary": "rgb(109, 76, 65)",
+        "secondary": "rgb(161, 136, 127)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(239, 235, 233)"
+      }
+    },
+    {
+      "id": "agua-pura-desalinizadora",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El arquitecto del agua pura",
+      "description": "El futuro estratega industrial que diseñará una planta desalinizadora de bajo costo para llevar agua pura a las zonas más apartadas.",
+      "colors": {
+        "primary": "rgb(109, 76, 65)",
+        "secondary": "rgb(161, 136, 127)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(239, 235, 233)"
+      }
+    },
+    {
+      "id": "transporte-inteligente",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El director del transporte inteligente",
+      "description": "El futuro desarrollador de sistemas que automatizará la logística de transporte público para que ninguna ruta se quede sin unidades.",
+      "colors": {
+        "primary": "rgb(63, 81, 181)",
+        "secondary": "rgb(121, 134, 203)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(232, 234, 246)"
+      }
+    },
+    {
+      "id": "artesanias-industrializadas",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El industrializador de artesanías",
+      "description": "El próximo ingeniero que creará una línea de producción masiva de artesanías margariteñas manteniendo la calidad y el toque manual.",
+      "colors": {
+        "primary": "rgb(191, 87, 0)",
+        "secondary": "rgb(255, 183, 77)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(255, 243, 224)"
+      }
+    },
+    {
+      "id": "archivo-fiestas-nube",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El archivista de fiestas en la nube",
+      "description": "El próximo experto en computación en la nube que almacenará todos los recuerdos de las fiestas de la isla en un servidor blindado.",
+      "colors": {
+        "primary": "rgb(56, 142, 170)",
+        "secondary": "rgb(129, 212, 250)",
+        "accent": "rgb(255, 107, 157)",
+        "background": "rgb(232, 245, 252)"
+      }
+    },
+    {
+      "id": "semaforos-playa",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El hackeador de semáforos playa-ready",
+      "description": "El futuro ingeniero que hackeará el sistema de los semáforos de la isla para que nunca más te agarre una cola cuando vas a la playa.",
+      "colors": {
+        "primary": "rgb(100, 149, 237)",
+        "secondary": "rgb(173, 216, 230)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(240, 248, 255)"
+      }
+    },
+    {
+      "id": "sello-excelencia-margarita",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El sello de excelencia margariteño",
+      "description": "El futuro ingeniero industrial que implementará un sistema de control de calidad tan estricto que cualquier producto \"Hecho en Margarita\" será sello de excelencia.",
+      "colors": {
+        "primary": "rgb(198, 40, 40)",
+        "secondary": "rgb(239, 154, 154)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(255, 235, 238)"
+      }
+    },
+    {
+      "id": "asistente-isleno",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El asistente con acento isleño",
+      "description": "El próximo ingeniero que desarrollará un asistente virtual con acento margariteño para resolver todas las dudas de los usuarios.",
+      "colors": {
+        "primary": "rgb(56, 142, 170)",
+        "secondary": "rgb(129, 212, 250)",
+        "accent": "rgb(255, 107, 157)",
+        "background": "rgb(232, 245, 252)"
+      }
+    },
+    {
+      "id": "empanadas-digitales",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El genio de las empanadas digitales",
+      "description": "El próximo genio de sistemas que automatizará los pedidos de empanadas en todo El Valle para que lleguen calientitas con un solo clic.",
+      "colors": {
+        "primary": "rgb(88, 101, 242)",
+        "secondary": "rgb(54, 209, 220)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(245, 247, 255)"
+      }
+    },
+    {
+      "id": "delivery-hasta-montana",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El mensajero hasta la montaña",
+      "description": "El próximo genio de los procesos que rediseñará la logística de los servicios de delivery para que lleguen a cualquier lugar, incluso a la montaña.",
+      "colors": {
+        "primary": "rgb(191, 87, 0)",
+        "secondary": "rgb(255, 183, 77)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(255, 243, 224)"
+      }
+    },
+    {
+      "id": "wifi-margarita",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El mago del Wi-Fi margariteño",
+      "description": "El próximo experto en redes que por fin logrará que el Wi-Fi en Margarita vuele más rápido que un bólido en la Av. Bolívar.",
+      "colors": {
+        "primary": "rgb(56, 142, 170)",
+        "secondary": "rgb(129, 212, 250)",
+        "accent": "rgb(255, 107, 157)",
+        "background": "rgb(232, 245, 252)"
+      }
+    },
+    {
+      "id": "conector-mar-mercado",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El conector mar-mercado",
+      "description": "El futuro arquitecto de software que creará una plataforma para que los pescadores locales vendan su mercancía directo a los mejores restaurantes de la isla.",
+      "colors": {
+        "primary": "rgb(63, 81, 181)",
+        "secondary": "rgb(121, 134, 203)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(232, 234, 246)"
+      }
+    },
+    {
+      "id": "maestro-ui-ux-web",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "Maestro del Diseño de UI/UX para Web",
+      "description": "El futuro diseñador de interfaces que convertirá cada sitio web de la isla en una experiencia tan intuitiva y bella que hasta tu abuela podrá reservar un paseo en catamarán sin perderse.",
+      "colors": {
+        "primary": "rgb(100, 149, 237)",
+        "secondary": "rgb(173, 216, 230)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(240, 248, 255)"
+      }
+    },
+    {
+      "id": "papeleras-inteligentes",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El vigilante de las papeleras",
+      "description": "El próximo genio que integrará sensores inteligentes en todas las papeleras de la playa para avisar cuándo necesitan limpieza automática.",
+      "colors": {
+        "primary": "rgb(88, 101, 242)",
+        "secondary": "rgb(54, 209, 220)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(245, 247, 255)"
+      }
+    },
+    {
+      "id": "obra-segura",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El guardián de la obra segura",
+      "description": "El próximo experto en seguridad industrial que diseñará protocolos para que trabajar en cualquier construcción sea más seguro que estar sentado en tu casa.",
+      "colors": {
+        "primary": "rgb(46, 125, 50)",
+        "secondary": "rgb(129, 199, 132)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(232, 245, 233)"
+      }
+    },
+    {
+      "id": "escuelas-optimizadas",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El optimizador de escuelas locales",
+      "description": "El próximo genio industrial que creará un sistema de gestión para las escuelas locales, mejorando el rendimiento académico mediante la optimización de recursos.",
+      "colors": {
+        "primary": "rgb(191, 87, 0)",
+        "secondary": "rgb(255, 183, 77)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(255, 243, 224)"
+      }
+    },
+    {
+      "id": "bici-electrica-modular",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El ensamblador de bicis eléctricas",
+      "description": "El próximo ingeniero que diseñará una planta modular de ensamblaje de bicicletas eléctricas para movernos por toda la isla sin contaminar.",
+      "colors": {
+        "primary": "rgb(121, 85, 72)",
+        "secondary": "rgb(215, 204, 200)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(250, 245, 242)"
+      }
+    },
+    {
+      "id": "dron-bebida-playa",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El mensajero aéreo de la playa",
+      "description": "El próximo visionario de sistemas que diseñará un dron capaz de llevarte una bebida helada a cualquier punto de la orilla de la playa.",
+      "colors": {
+        "primary": "rgb(56, 142, 170)",
+        "secondary": "rgb(129, 212, 250)",
+        "accent": "rgb(255, 107, 157)",
+        "background": "rgb(232, 245, 252)"
+      }
+    },
+    {
+      "id": "meteorologo-solar",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El meteorólogo del protector solar",
+      "description": "El próximo programador que diseñará un sistema de predicción climática hiperlocal para saber exactamente cuándo usar protector solar.",
+      "colors": {
+        "primary": "rgb(33, 150, 243)",
+        "secondary": "rgb(144, 202, 249)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(227, 242, 253)"
+      }
+    },
+    {
+      "id": "cazador-estacionamiento",
+      "subtitle": "Ingeniería de Sistemas",
+      "title": "El cazador de estacionamiento instantáneo",
+      "description": "El próximo genio de sistemas que programará una app para encontrar estacionamiento en el centro de Porlamar en menos de 5 segundos.",
+      "colors": {
+        "primary": "rgb(33, 150, 243)",
+        "secondary": "rgb(144, 202, 249)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(227, 242, 253)"
+      }
+    },
+    {
+      "id": "ferias-emprendedoras",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El director de ferias emprendedoras",
+      "description": "El futuro estratega industrial que creará un sistema de gestión para que las ferias de emprendedores funcionen como una empresa gigante y eficiente.",
+      "colors": {
+        "primary": "rgb(255, 107, 53)",
+        "secondary": "rgb(255, 210, 63)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(255, 248, 240)"
+      }
+    },
+    {
+      "id": "garante-toallas-hotel",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El garante de toallas en hoteles",
+      "description": "El próximo ingeniero industrial que optimizará las cadenas de suministro de los hoteles de la isla para que nunca falte ni una toalla.",
+      "colors": {
+        "primary": "rgb(121, 85, 72)",
+        "secondary": "rgb(215, 204, 200)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(250, 245, 242)"
+      }
+    },
+    {
+      "id": "riego-inteligente",
+      "subtitle": "Ingeniería Industrial",
+      "title": "El ingeniero del riego inteligente",
+      "description": "El próximo visionario que diseñará un sistema de riego automatizado para los cultivos locales usando aguas tratadas.",
+      "colors": {
+        "primary": "rgb(121, 85, 72)",
+        "secondary": "rgb(215, 204, 200)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(250, 245, 242)"
       }
     }
   ]
