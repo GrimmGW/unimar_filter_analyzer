@@ -1,7 +1,40 @@
 const cards = [
-  { emoji: '🎨', label: 'Creativo', colorClass: 'yellow' },
-  { emoji: '💡', label: 'Innovador', colorClass: 'green' },
-  { emoji: '🚀', label: 'Visionario', colorClass: 'purple' },
+  {
+    emoji: '🎨',
+    label: 'Creativo',
+    colorClass: 'yellow',
+    position: 'top-left',
+  },
+  {
+    emoji: '💡',
+    label: 'Innovador',
+    colorClass: 'green',
+    position: 'top-right',
+  },
+  {
+    emoji: '🚀',
+    label: 'Visionario',
+    colorClass: 'purple',
+    position: 'bottom-left',
+  },
+  {
+    emoji: '🔥',
+    label: 'Apasionado',
+    colorClass: 'red',
+    position: 'bottom-right',
+  },
+  {
+    emoji: '🌊',
+    label: 'Tranquilo',
+    colorClass: 'blue',
+    position: 'mid-right',
+  },
+  {
+    emoji: '⚡',
+    label: 'Dinámico',
+    colorClass: 'orange',
+    position: 'mid-left',
+  },
 ]
 
 export default function HeroCollage() {
@@ -13,8 +46,8 @@ export default function HeroCollage() {
 
       {cards.map((card) => (
         <div
-          key={card.colorClass}
-          className={`hero-collage__card hero-collage__card--${card.colorClass}`}
+          key={card.position}
+          className={`hero-collage__card hero-collage__card--${card.colorClass} hero-collage__card--${card.position}`}
         >
           <div className="hero-collage__avatar">{card.emoji}</div>
           <span

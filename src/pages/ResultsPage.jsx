@@ -1,7 +1,8 @@
-import { useEffect, useMemo } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import Layout from '../components/Layout'
 import ResultDisplay from '../components/ResultDisplay'
+import CircleWipe from '../components/CircleWipe'
 import { clearAnalysisSession, loadAnalysisSession } from '../utils/sessionStorage'
 import '../styles/results.css'
 
@@ -18,6 +19,10 @@ export default function ResultsPage() {
   const session = useMemo(
     () => resolveSession(location.state),
     [location.state],
+  )
+
+  const [showOpenWipe, setShowOpenWipe] = useState(
+    () => location.state?.wipeTransition === true,
   )
 
   useEffect(() => {
@@ -58,15 +63,24 @@ export default function ResultsPage() {
   if (!session) return null
 
   return (
-    <Layout>
-      <div className="page-container results-page">
-        <ResultDisplay
-          photoDataUrl={session.photoDataUrl}
-          result={session.result}
-          onNewAnalysis={handleNewAnalysis}
-          onShare={handleShare}
+    <>
+      <Layout>
+        <div className="page-container results-page">
+          <ResultDisplay
+            photoDataUrl={session.photoDataUrl}
+            result={session.result}
+            onNewAnalysis={handleNewAnalysis}
+            onShare={handleShare}
+          />
+        </div>
+      </Layout>
+
+      {showOpenWipe && (
+        <CircleWipe
+          phase="opening"
+          onComplete={() => setShowOpenWipe(false)}
         />
-      </div>
-    </Layout>
+      )}
+    </>
   )
 }

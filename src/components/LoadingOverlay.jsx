@@ -5,9 +5,8 @@ function getRandomDuration() {
   return 5000 + Math.random() * 5000
 }
 
-export default function LoadingOverlay({ onComplete }) {
+export default function LoadingOverlay({ onLoadingFinished }) {
   const [progress, setProgress] = useState(0)
-  const [isExiting, setIsExiting] = useState(false)
 
   useEffect(() => {
     const duration = getRandomDuration()
@@ -20,8 +19,7 @@ export default function LoadingOverlay({ onComplete }) {
       setProgress(nextProgress)
 
       if (elapsed >= duration) {
-        setIsExiting(true)
-        setTimeout(onComplete, 400)
+        onLoadingFinished()
         return
       }
 
@@ -30,11 +28,11 @@ export default function LoadingOverlay({ onComplete }) {
 
     frameId = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(frameId)
-  }, [onComplete])
+  }, [onLoadingFinished])
 
   return (
     <div
-      className={`loading-overlay ${isExiting ? 'loading-overlay--exit' : ''}`}
+      className="loading-overlay"
       role="alert"
       aria-live="polite"
       aria-busy="true"

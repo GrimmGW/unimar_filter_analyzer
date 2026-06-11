@@ -1,10 +1,14 @@
 const STORAGE_KEY = 'unimar-analyzer-session'
 
 export function saveAnalysisSession({ photoDataUrl, result }) {
-  sessionStorage.setItem(
-    STORAGE_KEY,
-    JSON.stringify({ photoDataUrl, result }),
-  )
+  try {
+    sessionStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({ photoDataUrl, result }),
+    )
+  } catch {
+    // sessionStorage puede fallar con imágenes muy grandes; el state de navegación sigue funcionando
+  }
 }
 
 export function loadAnalysisSession() {

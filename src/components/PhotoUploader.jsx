@@ -1,6 +1,12 @@
 import { useRef, useState } from 'react'
 import { useIsMobile } from '../hooks/useIsMobile'
-import { fileToDataUrl, validateImageFile } from '../utils/imageHelpers'
+import {
+  ALLOWED_EXTENSIONS,
+  getAcceptAttribute,
+  prepareImageFile,
+} from '../utils/imageHelpers'
+
+const FORMATS_LABEL = ALLOWED_EXTENSIONS.join(', ')
 
 export default function PhotoUploader({ onPhotoReady }) {
   const isMobile = useIsMobile()
@@ -8,27 +14,28 @@ export default function PhotoUploader({ onPhotoReady }) {
   const cameraInputRef = useRef(null)
   const [preview, setPreview] = useState(null)
   const [error, setError] = useState('')
+  const [isProcessing, setIsProcessing] = useState(false)
 
   const handleFile = async (file) => {
     if (!file) return
 
-    const validationError = validateImageFile(file)
-    if (validationError) {
-      setError(validationError)
-      setPreview(null)
-      onPhotoReady(null)
-      return
-    }
+    setIsProcessing(true)
+    setError('')
 
     try {
-      const dataUrl = await fileToDataUrl(file)
-      setPreview(dataUrl)
-      setError('')
+      const dataUrl = await prepareImageFile(file)
       onPhotoReady(dataUrl)
-    } catch {
-      setError('No se pudo cargar la imagen. Intenta de nuevo.')
+      setPreview(dataUrl)
+    } catch (err) {
+      const message =
+        err instanceof Error
+          ? err.message
+          : 'No se pudo cargar la imagen. Intenta con otro archivo.'
+      setError(message)
       setPreview(null)
       onPhotoReady(null)
+    } finally {
+      setIsProcessing(false)
     }
   }
 
@@ -43,16 +50,24 @@ export default function PhotoUploader({ onPhotoReady }) {
 
   const handleChangePhoto = () => {
     setPreview(null)
+    setError('')
     onPhotoReady(null)
     openFilePicker()
   }
 
+  const acceptValue = getAcceptAttribute()
+
   return (
     <div className="photo-uploader">
       <div
-        className={`photo-uploader__zone ${preview ? 'photo-uploader__zone--has-preview' : ''}`}
+        className={`photo-uploader__zone ${preview ? 'photo-uploader__zone--has-preview' : ''} ${isProcessing ? 'photo-uploader__zone--processing' : ''}`}
       >
-        {preview ? (
+        {isProcessing ? (
+          <div className="photo-uploader__processing">
+            <div className="photo-uploader__spinner" aria-hidden="true" />
+            <p className="photo-uploader__hint">Procesando imagen...</p>
+          </div>
+        ) : preview ? (
           <>
             <img
               src={preview}
@@ -77,11 +92,15 @@ export default function PhotoUploader({ onPhotoReady }) {
                 ? 'Sube una foto o tómate una selfie para comenzar'
                 : 'Sube una foto desde tus archivos para comenzar'}
             </p>
+            <p className="photo-uploader__formats">
+              Formatos permitidos: {FORMATS_LABEL} · Máximo 10 MB
+            </p>
             <div className="photo-uploader__buttons">
               <button
                 type="button"
                 className="button is-rounded btn-outline"
                 onClick={openFilePicker}
+                disabled={isProcessing}
               >
                 Subir imagen
               </button>
@@ -90,6 +109,7 @@ export default function PhotoUploader({ onPhotoReady }) {
                   type="button"
                   className="button is-rounded btn-primary"
                   onClick={openCamera}
+                  disabled={isProcessing}
                 >
                   Tomar foto
                 </button>
@@ -99,19 +119,23 @@ export default function PhotoUploader({ onPhotoReady }) {
         )}
       </div>
 
-      {error && <p className="photo-uploader__error">{error}</p>}
+      {error && (
+        <p className="photo-uploader__error" role="alert">
+          {error}
+        </p>
+      )}
 
       <input
         ref={fileInputRef}
         type="file"
-        accept="image/*"
+        accept={acceptValue}
         hidden
         onChange={handleInputChange}
       />
       <input
         ref={cameraInputRef}
         type="file"
-        accept="image/*"
+        accept={acceptValue}
         capture="user"
         hidden
         onChange={handleInputChange}

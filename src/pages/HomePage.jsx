@@ -3,7 +3,9 @@ import { useNavigate } from 'react-router-dom'
 import Layout from '../components/Layout'
 import PhotoUploader from '../components/PhotoUploader'
 import HeroCollage from '../components/HeroCollage'
+import TitleCarousel from '../components/TitleCarousel'
 import LoadingOverlay from '../components/LoadingOverlay'
+import CircleWipe from '../components/CircleWipe'
 import resultsCatalog from '../data/results.json'
 import { pickRandomResult } from '../utils/pickRandomResult'
 import { saveAnalysisSession } from '../utils/sessionStorage'
@@ -13,14 +15,25 @@ export default function HomePage() {
   const navigate = useNavigate()
   const [photoDataUrl, setPhotoDataUrl] = useState(null)
   const [isAnalyzing, setIsAnalyzing] = useState(false)
+  const [showCloseWipe, setShowCloseWipe] = useState(false)
 
-  const handleAnalysisComplete = useCallback(() => {
+  const navigateToResults = useCallback(() => {
     const result = pickRandomResult(resultsCatalog)
-    const session = { photoDataUrl, result }
+    const session = {
+      photoDataUrl,
+      result,
+      wipeTransition: true,
+    }
 
     saveAnalysisSession(session)
     navigate('/resultados', { state: session })
+    setIsAnalyzing(false)
+    setShowCloseWipe(false)
   }, [navigate, photoDataUrl])
+
+  const handleLoadingFinished = useCallback(() => {
+    setShowCloseWipe(true)
+  }, [])
 
   const handleStartAnalysis = () => {
     if (!photoDataUrl) return
@@ -29,40 +42,46 @@ export default function HomePage() {
 
   return (
     <Layout>
-      <div className="page-container home-hero">
-        <div className="columns is-vcentered is-multiline home-columns">
-          <div className="column is-12-mobile is-7-tablet is-6-desktop">
-            <span className="home-hero__tag">Análisis de perfil UNIMAR</span>
-            <h1 className="home-hero__title">
-              <span className="home-hero__title-accent">¿Quién </span>
-              seré yo?
-            </h1>
-            <p className="home-hero__subtitle">
-              Sube tu foto y descubre un resultado aleatorio sobre tu futuro
-              profesional. Rápido, divertido y con estilo.
-            </p>
+      <div className="home-centered">
+        <div className="home-centered__content">
+          <h1 className="home-hero__title">
+            <span className="home-hero__title-accent">¿Quién </span>
+            seré yo?
+          </h1>
+          <p className="home-hero__subtitle">
+            Tómate una foto y descubre un resultado aleatorio sobre tu futuro
+            profesional. Rápido, divertido y con estilo.
+          </p>
 
-            <PhotoUploader onPhotoReady={setPhotoDataUrl} />
-
-            <div className="home-hero__actions">
-              <button
-                type="button"
-                className="button is-rounded is-medium btn-primary"
-                disabled={!photoDataUrl || isAnalyzing}
-                onClick={handleStartAnalysis}
-              >
-                Empezar análisis
-              </button>
+          <div className="home-stage">
+            <HeroCollage />
+            <div className="home-stage__core">
+              <PhotoUploader onPhotoReady={setPhotoDataUrl} />
             </div>
           </div>
 
-          <div className="column is-12-mobile is-5-tablet is-6-desktop">
-            <HeroCollage />
+          <div className="home-hero__actions">
+            <button
+              type="button"
+              className="button is-rounded is-medium btn-primary"
+              disabled={!photoDataUrl || isAnalyzing}
+              onClick={handleStartAnalysis}
+            >
+              Empezar análisis
+            </button>
           </div>
         </div>
+
+        <TitleCarousel results={resultsCatalog.results} />
       </div>
 
-      {isAnalyzing && <LoadingOverlay onComplete={handleAnalysisComplete} />}
+      {isAnalyzing && (
+        <LoadingOverlay onLoadingFinished={handleLoadingFinished} />
+      )}
+
+      {showCloseWipe && (
+        <CircleWipe phase="closing" onComplete={navigateToResults} />
+      )}
     </Layout>
   )
 }

@@ -8,6 +8,8 @@
   --color-yellow: #ffd23f;
   --color-green: #a8e063;
   --color-purple: #7b5ea7;
+  --color-red-pastel: #ff8a8a;
+  --color-blue-pastel: #a8d8f0;
   --radius-lg: 2rem;
   --radius-pill: 9999px;
   --font-serif: 'DM Serif Display', Georgia, serif;
@@ -50,65 +52,6 @@ h3 {
   flex-direction: column;
 }
 
-.app-header {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  padding: 1rem 1.25rem 0;
-}
-
-.app-header__bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0.85rem 1.5rem;
-  background: #fff;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-soft);
-}
-
-.app-header__brand {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  text-decoration: none;
-  color: var(--color-text);
-}
-
-.app-header__logo {
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: 50%;
-  background: var(--color-orange);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-
-.app-header__logo-star {
-  color: #fff;
-  font-size: 1rem;
-  line-height: 1;
-}
-
-.app-header__title {
-  font-family: var(--font-sans);
-  font-weight: 600;
-  font-size: 1rem;
-}
-
-.app-header__cta {
-  background: var(--color-text) !important;
-  color: #fff !important;
-  border: none !important;
-  font-weight: 600;
-  padding-left: 1.25rem !important;
-  padding-right: 1.25rem !important;
-}
-
 .app-main {
   flex: 1;
   display: flex;
@@ -149,15 +92,6 @@ h3 {
 }
 
 @media screen and (max-width: 768px) {
-  .app-header__bar {
-    padding: 0.75rem 1rem;
-    border-radius: 1.25rem;
-  }
-
-  .app-header__title {
-    font-size: 0.9rem;
-  }
-
   .page-container {
     padding: 0.75rem 1rem 1.5rem;
   }
