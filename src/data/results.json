@@ -1,0 +1,59 @@
+{
+  "results": [
+    {
+      "id": "flutter-mobile-dev",
+      "title": "Ingeniero de sistemas y desarrollador de aplicaciones móviles en Flutter",
+      "description": "Diseñas y construyes apps multiplataforma con interfaces fluidas, conectando lógica, diseño y experiencia de usuario.",
+      "colors": {
+        "primary": "rgb(88, 101, 242)",
+        "secondary": "rgb(54, 209, 220)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(245, 247, 255)"
+      }
+    },
+    {
+      "id": "medico-general",
+      "title": "Médico general especializado en atención primaria",
+      "description": "Diagnosticas, acompañas y cuidas la salud de las personas, combinando ciencia, empatía y vocación de servicio.",
+      "colors": {
+        "primary": "rgb(46, 125, 50)",
+        "secondary": "rgb(129, 199, 132)",
+        "accent": "rgb(255, 214, 0)",
+        "background": "rgb(232, 245, 233)"
+      }
+    },
+    {
+      "id": "disenador-ux",
+      "title": "Diseñador UX/UI y creativo digital",
+      "description": "Transformas ideas en experiencias visuales intuitivas, investigando usuarios y prototipando soluciones memorables.",
+      "colors": {
+        "primary": "rgb(123, 94, 167)",
+        "secondary": "rgb(255, 107, 157)",
+        "accent": "rgb(255, 210, 63)",
+        "background": "rgb(248, 240, 255)"
+      }
+    },
+    {
+      "id": "emprendedor-tech",
+      "title": "Emprendedor tecnológico y fundador de startups",
+      "description": "Identificas oportunidades, construyes equipos y lanzas productos innovadores que resuelven problemas reales.",
+      "colors": {
+        "primary": "rgb(255, 107, 53)",
+        "secondary": "rgb(255, 210, 63)",
+        "accent": "rgb(168, 224, 99)",
+        "background": "rgb(255, 248, 240)"
+      }
+    },
+    {
+      "id": "docente-universitario",
+      "title": "Docente universitario e investigador académico",
+      "description": "Compartes conocimiento, guías a nuevas generaciones y produces investigación que enriquece tu comunidad.",
+      "colors": {
+        "primary": "rgb(100, 149, 237)",
+        "secondary": "rgb(173, 216, 230)",
+        "accent": "rgb(255, 107, 53)",
+        "background": "rgb(240, 248, 255)"
+      }
+    }
+  ]
+}

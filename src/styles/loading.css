@@ -1,0 +1,106 @@
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  animation: overlayEnter 0.5s var(--transition-bounce) forwards;
+}
+
+.loading-overlay--exit {
+  animation: overlayExit 0.4s ease forwards;
+}
+
+.loading-overlay__gradient {
+  position: absolute;
+  inset: -50%;
+  background:
+    radial-gradient(circle at 20% 30%, rgb(173, 216, 230) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgb(200, 230, 255) 0%, transparent 45%),
+    radial-gradient(circle at 60% 80%, rgb(135, 206, 235) 0%, transparent 50%),
+    radial-gradient(circle at 10% 70%, rgb(176, 224, 230) 0%, transparent 45%),
+    radial-gradient(circle at 90% 60%, rgb(100, 149, 237) 0%, transparent 40%),
+    linear-gradient(135deg, rgb(200, 230, 255), rgb(173, 216, 230), rgb(135, 206, 235));
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease-in-out infinite alternate;
+}
+
+.loading-overlay__content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 2rem;
+  max-width: 420px;
+}
+
+.loading-overlay__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  color: rgb(30, 60, 100);
+  margin-bottom: 0.75rem;
+}
+
+.loading-overlay__subtitle {
+  font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+  color: rgba(30, 60, 100, 0.75);
+  margin-bottom: 2rem;
+}
+
+.loading-overlay__progress-track {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.loading-overlay__progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, rgb(100, 149, 237), rgb(135, 206, 235), rgb(200, 230, 255));
+  border-radius: var(--radius-pill);
+  transition: width 0.3s ease;
+}
+
+.loading-overlay__percent {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(30, 60, 100, 0.6);
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    background-position: 100% 50%;
+    transform: rotate(2deg) scale(1.05);
+  }
+  100% {
+    background-position: 50% 100%;
+    transform: rotate(-1deg) scale(1.02);
+  }
+}
+
+@keyframes overlayEnter {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes overlayExit {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
